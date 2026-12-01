@@ -51,5 +51,9 @@ features. Other Dell AIO models may use different WMI events.
 
 ## License
 
-No license has been selected yet. Public visibility does not grant permission
-to redistribute or modify this code.
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+## Credits
+
+- Project prompt and hardware testing: tynewlin
+- Code implementation assistance: OpenAI Codex
