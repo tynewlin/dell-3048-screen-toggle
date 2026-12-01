@@ -1,4 +1,5 @@
 # Dell Inspiron 20 3048 Screen Toggle
+Note from @tynewlin: I had Codex write this code because my Dell 3048 side buttons were all functional except for the one which is supposed to trigger the Dell OSD settings menu, except that software is Windows-specific. This code give the button a display sleep/wake function to reduce LCD burn-in and power consumption while running tasks for hours or days. This does not restore the Dell OSD settings menu (long press), only the display sleep/wake function (short press). If this helped, great! I am working on a native OSD menu to be toggled by the long press, and navigated by the two backlight brightness buttons with the OSD button being the selector toggle. I will post the updated version as a separate repository.
 
 This Linux helper listens to the Dell Inspiron 20 3048's WMI input device and
 toggles the built-in panel between DPMS off and on when the display button is
