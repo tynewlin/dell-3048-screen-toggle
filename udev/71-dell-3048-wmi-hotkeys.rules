@@ -1,0 +1,3 @@
+# Give the dedicated helper group read access to only this Dell AIO hotkey
+# event node. install-udev.sh creates the group before installing this rule.
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{name}=="Dell AIO WMI hotkeys", GROUP="dell-aio-hotkeys", MODE="0660"
